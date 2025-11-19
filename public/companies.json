@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "Aurora Tech",
+    "location": "Bengaluru, India",
+    "industry": "Software",
+    "employees": 120,
+    "website": "https://auroratech.example"
+  },
+  {
+    "id": "2",
+    "name": "GreenFields Agriculture",
+    "location": "Pune, India",
+    "industry": "Agriculture",
+    "employees": 45,
+    "website": "https://greenfields.example"
+  },
+  {
+    "id": "3",
+    "name": "Nimbus Cloud",
+    "location": "Hyderabad, India",
+    "industry": "Cloud Services",
+    "employees": 320,
+    "website": "https://nimbuscloud.example"
+  },
+  {
+    "id": "4",
+    "name": "Sunrise Retail",
+    "location": "Mumbai, India",
+    "industry": "Retail",
+    "employees": 78,
+    "website": "https://sunriseretail.example"
+  },
+  {
+    "id": "5",
+    "name": "Pixel Studios",
+    "location": "Chennai, India",
+    "industry": "Design",
+    "employees": 52,
+    "website": "https://pixelstudios.example"
+  },
+  {
+    "id": "6",
+    "name": "SkyHigh Logistics",
+    "location": "Delhi, India",
+    "industry": "Logistics",
+    "employees": 210,
+    "website": "https://skyhighlogistics.example"
+  },
+  {
+    "id": "7",
+    "name": "BlueOcean Finance",
+    "location": "Kolkata, India",
+    "industry": "Finance",
+    "employees": 150,
+    "website": "https://blueoceanfinance.example"
+  },
+  {
+    "id": "8",
+    "name": "NextGen Robotics",
+    "location": "Bengaluru, India",
+    "industry": "Robotics",
+    "employees": 68,
+    "website": "https://nextgenrobotics.example"
+  },
+  {
+    "id": "9",
+    "name": "EcoCycle Energy",
+    "location": "Ahmedabad, India",
+    "industry": "Energy",
+    "employees": 95,
+    "website": "https://ecocycleenergy.example"
+  },
+  {
+    "id": "10",
+    "name": "Quantum Innovations",
+    "location": "Hyderabad, India",
+    "industry": "Research",
+    "employees": 134,
+    "website": "https://quantuminnovations.example"
+  },
+  {
+    "id": "11",
+    "name": "Evergreen Foods",
+    "location": "Pune, India",
+    "industry": "Food Production",
+    "employees": 250,
+    "website": "https://evergreenfoods.example"
+  },
+  {
+    "id": "12",
+    "name": "MetroBuild Constructions",
+    "location": "Delhi, India",
+    "industry": "Construction",
+    "employees": 410,
+    "website": "https://metrobuild.example"
+  },
+  {
+    "id": "13",
+    "name": "Zenith Electronics",
+    "location": "Chennai, India",
+    "industry": "Electronics",
+    "employees": 185,
+    "website": "https://zenithelectronics.example"
+  },
+  {
+    "id": "14",
+    "name": "RapidHire HR Solutions",
+    "location": "Bengaluru, India",
+    "industry": "Human Resources",
+    "employees": 60,
+    "website": "https://rapidhire.example"
+  },
+  {
+    "id": "15",
+    "name": "BlueWave Media",
+    "location": "Mumbai, India",
+    "industry": "Media",
+    "employees": 92,
+    "website": "https://bluewavemedia.example"
+  },
+  {
+    "id": "16",
+    "name": "HealWell Hospitals",
+    "location": "Hyderabad, India",
+    "industry": "Healthcare",
+    "employees": 520,
+    "website": "https://healwellhospitals.example"
+  },
+  {
+    "id": "17",
+    "name": "UrbanStyle Fashion",
+    "location": "Kolkata, India",
+    "industry": "Fashion",
+    "employees": 75,
+    "website": "https://urbanstyle.example"
+  },
+  {
+    "id": "18",
+    "name": "BrightFuture Education",
+    "location": "Delhi, India",
+    "industry": "Education",
+    "employees": 110,
+    "website": "https://brightfutureedu.example"
+  },
+  {
+    "id": "19",
+    "name": "ClearPath Consulting",
+    "location": "Pune, India",
+    "industry": "Consulting",
+    "employees": 40,
+    "website": "https://clearpathconsulting.example"
+  },
+  {
+    "id": "20",
+    "name": "SolarSphere Technologies",
+    "location": "Ahmedabad, India",
+    "industry": "Renewable Energy",
+    "employees": 160,
+    "website": "https://solarsphere.example"
+  }
+]

@@ -1,0 +1,28 @@
+:root{
+--bg:#f7f8fa;
+--card:#fff;
+--muted:#666;
+--accent:#0b5fff;
+}
+body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;color:#111}
+.app-container{max-width:1100px;margin:24px auto;padding:16px}
+.app-header h1{margin:0;font-size:1.6rem}
+.muted{color:var(--muted);margin-top:6px}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.filters input.search{flex:1;min-width:180px;padding:8px;border-radius:6px;border:1px solid #ddd}
+.filters select{padding:8px;border-radius:6px;border:1px solid #ddd}
+.table-container{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.companies-table{width:100%;border-collapse:collapse}
+.companies-table th, .companies-table td{padding:10px 8px;text-align:left;border-bottom:1px solid #f0f0f0}
+.companies-table thead th{font-weight:600}
+.state{padding:20px;text-align:center;color:var(--muted)}
+.state.error{color:#b00020}
+
+
+@media (max-width:720px){
+.companies-table thead{display:none}
+.companies-table, .companies-table tbody, .companies-table tr, .companies-table td{display:block;width:100%}
+.companies-table tr{margin-bottom:12px}
+.companies-table td{padding:8px 12px;border-bottom:0;background:linear-gradient(90deg,rgba(255,255,255,0.7),transparent);}
+.companies-table td:before{content:attr(data-label);font-weight:600;display:block;margin-bottom:6px}
+}
