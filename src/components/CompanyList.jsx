@@ -10,7 +10,12 @@
 //   const [loading, setLoading] = useState(true)
 //   const [error, setError] = useState(null)
 
-//   const [filters, setFilters] = useState({ q: '', location: '', industry: '' })
+//   const [filters, setFilters] = useState({
+//     q: '',
+//     location: '',
+//     industry: '',
+//     sort: ''
+//   })
 
 //   useEffect(() => {
 //     const controller = new AbortController()
@@ -38,17 +43,32 @@
 //     return Array.from(new Set(companies.map(c => c.industry)))
 //   }, [companies])
 
+//   // Filtering + Sorting
 //   const filtered = useMemo(() => {
 //     const q = filters.q.trim().toLowerCase()
-//     return companies.filter(c => {
+
+//     let result = companies.filter(c => {
 //       if (q && !c.name.toLowerCase().includes(q)) return false
 //       if (filters.location && c.location !== filters.location) return false
 //       if (filters.industry && c.industry !== filters.industry) return false
 //       return true
 //     })
+
+//     // Sorting
+//     if (filters.sort === "name-asc") {
+//       result.sort((a, b) => a.name.localeCompare(b.name))
+//     } 
+//     else if (filters.sort === "name-desc") {
+//       result.sort((a, b) => b.name.localeCompare(a.name))
+//     } 
+//     else if (filters.sort === "employees-asc") {
+//       result.sort((a, b) => a.employees - b.employees)
+//     }
+
+//     return result
 //   }, [companies, filters])
 
-//   // Pagination state
+//   // Pagination
 //   const [page, setPage] = useState(1)
 //   const rowsPerPage = 5
 
@@ -91,9 +111,7 @@
 //                   <td>{c.location}</td>
 //                   <td>{c.industry}</td>
 //                   <td>{c.employees}</td>
-//                   <td>
-//                     <a href={c.website} target="_blank" rel="noreferrer">Visit</a>
-//                   </td>
+//                   <td><a href={c.website} target="_blank" rel="noreferrer">Visit</a></td>
 //                 </tr>
 //               ))}
 //             </tbody>
@@ -101,7 +119,7 @@
 //         )}
 //       </div>
 
-//       {/* MUI Pagination */}
+//       {/* Pagination */}
 //       <Pagination
 //         count={Math.ceil(filtered.length / rowsPerPage)}
 //         page={page}
@@ -168,14 +186,12 @@ export default function CompanyList() {
       return true
     })
 
-    // Sorting
+    // Sorting logic
     if (filters.sort === "name-asc") {
       result.sort((a, b) => a.name.localeCompare(b.name))
-    } 
-    else if (filters.sort === "name-desc") {
+    } else if (filters.sort === "name-desc") {
       result.sort((a, b) => b.name.localeCompare(a.name))
-    } 
-    else if (filters.sort === "employees-asc") {
+    } else if (filters.sort === "employees-asc") {
       result.sort((a, b) => a.employees - b.employees)
     }
 
@@ -197,9 +213,14 @@ export default function CompanyList() {
 
   return (
     <div className="company-list-wrapper">
+
+      
       <Filters
         filters={filters}
-        setFilters={setFilters}
+        setFilters={(updatedFilters) => {
+          setFilters(updatedFilters);
+          setPage(1); // IMPORTANT: Fixes filtering on any page
+        }}
         locations={locations}
         industries={industries}
       />
@@ -225,7 +246,11 @@ export default function CompanyList() {
                   <td>{c.location}</td>
                   <td>{c.industry}</td>
                   <td>{c.employees}</td>
-                  <td><a href={c.website} target="_blank" rel="noreferrer">Visit</a></td>
+                  <td>
+                    <a href={c.website} target="_blank" rel="noreferrer">
+                      Visit
+                    </a>
+                  </td>
                 </tr>
               ))}
             </tbody>
